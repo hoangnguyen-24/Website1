@@ -1,0 +1,15 @@
+{"settings":{"view":"3d"},
+"units":[
+{"id":"u1","title":"Unit 1: Our new school","vi":"Lớp học mới","emoji":"🏫","c1":"#ff7a6b","c2":"#ffc93c",
+ "words":[["pencil","bút chì","✏️"],["bag","cặp sách","🎒"],["book","quyển sách","📘"],["pen","bút mực","🖊️"],["chair","cái ghế","🪑"],["teacher","giáo viên","🧑‍🏫"],["ruler","thước kẻ","📏"],["door","cửa ra vào","🚪"]],
+ "patterns":[["It's on the desk.","Nó ở trên bàn.","Dùng on khi vật nằm trên mặt phẳng."],["It's in the bag.","Nó ở trong cặp.","Dùng in khi vật nằm bên trong."],["It's under the chair.","Nó ở dưới ghế.","Dùng under khi vật nằm bên dưới."]],
+ "treasure":{"text":["Hello! I am Mia.","This is my classroom.","The book is on the desk.","The pencil is in my bag."],
+  "qs":[["Where is the book?",["on the desk","in the bag","under the chair"],0,"Câu 3 nói: the book is on the desk."],["Where is the pencil?",["on the desk","in my bag","under the chair"],1,"Câu 4 nói: the pencil is in my bag."]]},
+ "stations":[{"t":"flash","n":"Học từ","e":"🃏","x":14,"y":72},{"t":"listen","n":"Nghe","e":"🎧","x":34,"y":34},{"t":"sentence","n":"Xếp câu","e":"🧩","x":56,"y":68},{"t":"spell","n":"Đánh vần","e":"✍️","x":74,"y":32},{"t":"treasure","n":"Kho báu","e":"🧰","x":88,"y":70}]},
+{"id":"u2","title":"Unit 2: All about us","vi":"Về chúng ta","emoji":"👪","c1":"#3ecf9a","c2":"#9b7bff",
+ "words":[["mum","mẹ","👩"],["dad","bố","👨"],["grandma","bà","👵"],["grandpa","ông","👴"],["brother","anh/em trai","👦"],["sister","chị/em gái","👧"],["nose","mũi","👃"],["ear","tai","👂"],["mouth","miệng","👄"],["hand","bàn tay","✋"]],
+ "patterns":[["This is my mum.","Đây là mẹ của mình.","This is my + người thân để giới thiệu."],["She's my grandma.","Bà ấy là bà của mình.","She dùng cho nữ, he dùng cho nam."],["I've got brown hair.","Mình có tóc nâu.","I've got dùng để nói mình có gì."]],
+ "treasure":{"text":["This is my family.","This is my mum. She has brown hair.","This is my grandpa. He has blue eyes.","I love my family."],
+  "qs":[["Who has brown hair?",["mum","grandpa","sister"],0,"Câu 2: mum has brown hair."],["Who has blue eyes?",["mum","grandpa","brother"],1,"Câu 3: grandpa has blue eyes."]]},
+ "stations":[{"t":"flash","n":"Học từ","e":"🃏","x":14,"y":68},{"t":"listen","n":"Nghe","e":"🎧","x":32,"y":30},{"t":"sentence","n":"Xếp câu","e":"🧩","x":54,"y":66},{"t":"spell","n":"Đánh vần","e":"✍️","x":72,"y":30},{"t":"treasure","n":"Kho báu","e":"🧰","x":88,"y":66}]}
+]}
